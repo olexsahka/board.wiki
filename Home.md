@@ -1,5 +1,5 @@
-## Bonch-life
-###Web flask project
+#  Bonch-life
+## Web flask project
 1. Who is this project for?
    - first of all, this project for me, to study the web framework-a flask, at the moment the application is training
    - and subsequently for students of St. Bonch Bruyevich living in a hostel
